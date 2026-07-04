@@ -3,26 +3,37 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Planify - Your WhatsApp Productivity Assistant</title>
+<title>Planify - Tasks, Expenses, Reminders from WhatsApp</title>
 <style>
 * { margin: 0; padding: 0; box-sizing: border-box; }
 body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #1a1a1a; line-height: 1.6; }
-.hero { background: linear-gradient(135deg, #0d7377, #14919b); color: white; padding: 4rem 1rem; text-align: center; }
-.hero h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
-.hero p { font-size: 1.2rem; opacity: 0.9; max-width: 600px; margin: 0 auto; }
-.features { max-width: 700px; margin: 3rem auto; padding: 0 1rem; }
-.features h2 { color: #0d7377; margin-bottom: 1.5rem; text-align: center; }
+.hero { background: linear-gradient(135deg, #1a1a1a, #2d2d2d); color: white; padding: 5rem 1rem; text-align: center; }
+.hero h1 { font-size: 3rem; margin-bottom: 0.5rem; color: #1D9E75; }
+.hero .tagline { font-size: 1.4rem; opacity: 0.95; max-width: 600px; margin: 0 auto 1rem; }
+.hero .desc { font-size: 1rem; opacity: 0.75; max-width: 550px; margin: 0 auto 2.5rem; }
+.badges { display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; margin-bottom: 1rem; }
+.badges a { display: inline-block; background: #1D9E75; color: white; text-decoration: none; padding: 0.75rem 1.5rem; border-radius: 8px; font-weight: 600; font-size: 0.95rem; transition: opacity 0.2s; }
+.badges a:hover { opacity: 0.85; }
+.features { max-width: 750px; margin: 3rem auto; padding: 0 1rem; }
+.features h2 { color: #1D9E75; margin-bottom: 1.5rem; text-align: center; font-size: 1.6rem; }
 .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; }
-.feature { padding: 1.5rem; border-radius: 12px; background: #f0f9f9; }
-.feature h3 { color: #0d7377; margin-bottom: 0.5rem; }
-.footer { text-align: center; padding: 2rem 1rem; color: #666; font-size: 0.85rem; }
-.footer a { color: #0d7377; }
+.feature { padding: 1.5rem; border-radius: 12px; background: #f4faf7; border: 1px solid #e0f0ea; }
+.feature h3 { color: #1D9E75; margin-bottom: 0.5rem; }
+.footer { text-align: center; padding: 2rem 1rem; color: #666; font-size: 0.85rem; border-top: 1px solid #eee; }
+.footer a { color: #1D9E75; text-decoration: none; }
+.footer a:hover { text-decoration: underline; }
+.footer p + p { margin-top: 0.5rem; }
 </style>
 </head>
 <body>
 <div class="hero">
 <h1>Planify</h1>
-<p>Turn your WhatsApp messages into organized expenses, reminders, notes, and files. Works in English and Arabic.</p>
+<p class="tagline">Tasks, Expenses, Reminders from WhatsApp</p>
+<p class="desc">Organize the things you already send in WhatsApp. Expenses, reminders, receipts, notes, links, files &mdash; in English or Arabic.</p>
+<div class="badges">
+<a href="#">Download on the App Store</a>
+<a href="#">Get it on Google Play</a>
+</div>
 </div>
 
 <div class="features">
@@ -33,22 +44,23 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-
 <p>Send "spent 5 OMR on lunch" via WhatsApp. Planify logs it with the amount, currency, and category.</p>
 </div>
 <div class="feature">
-<h3>Reminders & Tasks</h3>
+<h3>Reminders &amp; Tasks</h3>
 <p>Send "remind me tomorrow at 9 AM" and Planify creates a task with a WhatsApp reminder.</p>
 </div>
 <div class="feature">
 <h3>Vault</h3>
-<p>Save receipts, links, codes, notes, and files. Search and download them later from any device.</p>
+<p>Save receipts, links, codes, notes, and files. Search and retrieve them later from any device.</p>
 </div>
 <div class="feature">
-<h3>Cross-Platform</h3>
+<h3>Cross-Platform Sync</h3>
 <p>Your data syncs across WhatsApp, the mobile app, and the web dashboard. One phone number, one account.</p>
 </div>
 </div>
 </div>
 
 <div class="footer">
-<p>&copy; 2026 Ideal Intelligence &middot; <a href="privacy.html">Privacy Policy</a> &middot; <a href="support.html">Support</a></p>
+<p><a href="privacy.html">Privacy Policy</a> &middot; <a href="support.html">Support</a></p>
+<p>&copy; 2026 Ideal Intelligence. Not affiliated with WhatsApp or Meta.</p>
 </div>
 </body>
 </html>
